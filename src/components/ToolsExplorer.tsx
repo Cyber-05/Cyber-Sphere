@@ -6,6 +6,7 @@ const toolsDatabase = [
   // OSINT
   { name: 'Shodan', desc: 'Search engine for finding internet-connected devices', category: 'OSINT', link: 'https://shodan.io', color: 'red', verified: true },
   { name: 'Maltego', desc: 'Visual intelligence tool for reconnaissance', category: 'OSINT', link: 'https://maltego.com', color: 'orange', verified: true },
+  { name: 'UserSearch', desc: 'Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.', category: 'OSINT', link: 'https://usersearch.com/', color: 'cyan', verified: false },
   { name: 'theHarvester', desc: 'Python tool for gathering email and subdomain info', category: 'OSINT', link: 'https://github.com/laramies/theHarvester', color: 'yellow', verified: true },
   { name: 'Recon-ng', desc: 'Full-featured web reconnaissance framework', category: 'OSINT', link: 'https://github.com/lanmaster53/recon-ng', color: 'green', verified: true },
 
